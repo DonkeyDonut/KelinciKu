@@ -1,0 +1,18 @@
+{
+  "name": "kelinciku",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kelinciku: interactive prototype of a school communication and student documentation app for SNIK (Sekolah Nusantara Ibu Kelinci).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "npm run build && python3 -m pytest tests -q"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "jspdf": "2.5.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
